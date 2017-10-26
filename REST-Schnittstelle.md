@@ -69,3 +69,30 @@ Eine Erläuterung der einzelnen Parameter:
 ***
 
 # /bot/:id
+In diesem Endpunkt gibt es 3 Methoden die angesprochen werden können:
+* GET
+* DELETE
+* PUT
+
+Im Folgenden werden die genauen Definitionen dieser 2 Methoden erläutert:
+***
+## GET
+### Header
+### Parameter
+### Erfolg
+#### Response
+``
+***
+## DELETE
+### Header
+### Parameter
+### Erfolg
+#### Response
+``
+***
+## PUT
+### Header
+### Parameter
+### Erfolg
+#### Response
+``
