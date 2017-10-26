@@ -14,12 +14,13 @@ Keine
 Keine
 ### Erfolg
 #### Response
-`{
-"status": 200,
+```json
+{
+    "status": 200,
     "error": false,
     "message": "All bots has been returned.",
     "extra": []
-}`
+}```
 
 ***
 
