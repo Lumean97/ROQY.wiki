@@ -14,12 +14,12 @@ Keine
 Keine
 ### Erfolg
 #### Response
-{
-    "status": 200,
+`{
+"status": 200,
     "error": false,
     "message": "All bots has been returned.",
     "extra": []
-}
+}`
 
 ***
 
@@ -27,17 +27,19 @@ Keine
 ### Header
 Keine
 ### Parameter
-{
-	"name": "",
-	"description": "",
-	"intents": [{
-		"id": 0,
-		"name": "",
-		"answer": "",
-		"nextIntents": [],
-		"questions": []
-	}]
-}
+`{
+  "name":"",
+  "description":"",
+  "intents":[
+      {
+        "id":0,
+        "name":"",
+        "answer":"",
+        "nextIntents":[],
+        "questions":[]
+      }
+  ]
+}`
 
 Eine Erläuterung der einzelnen Parameter:
 ##### name - Der Name des Bots
@@ -50,20 +52,20 @@ Eine Erläuterung der einzelnen Parameter:
 * questions - Fragen, welche beispielsweise auf diesen Intent führen können (Strings)
 ### Erfolg
 #### Response
-{
+`{
     "status": 201,
     "error": false,
     "message": "The bot has been created successfully.",
     "extra": []
-}
+}`
 ### Fehlschlag
 #### Response
-{
+`{
     "status": 404,
     "error": true,
     "message": "A bot with that name already exists!",
     "extra": []
-}
+}`
 Wird zurückgegeben, wenn ein Bot mit dem übergebenen Namen bereits existiert.
 
 ***
@@ -83,7 +85,7 @@ Keine
 * :id - Die ID des Bots
 ### Erfolg
 #### Response
-{
+`{
 	"status": 200,
 	"error": false,
 	"message": "The bot has been Found!",
@@ -99,17 +101,17 @@ Keine
 			"questions": []
 		}]
 	}
-}
+}`
 
 In extra würde der eigentliche Bot stehen. Eine Erläuterung der einzelnen Parameter des Responses in extra, ist in POST /bot unter dem Punkt "Parameter" zu finden.
 ### Fehlschlag
 #### Response
-{
+`{
     "status": 404,
     "error": true,
     "message": "The bot could not be found!",
     "extra": []
-}
+}`
 Wird zurückgegeben, wenn der Bot mit dieser ID nicht existiert.
 ***
 ## DELETE
@@ -119,20 +121,20 @@ Keine
 * :id - Die ID des Bots
 ### Erfolg
 #### Response
-{
+`{
     "status": 200,
     "error": true,
     "message": "The Bot has been deleted successfully!",
     "extra": []
-}
+}`
 ### Fehlschlag
 #### Response
-{
+`{
     "status": 404,
     "error": true,
     "message": "The bot could not be found!",
     "extra": []
-}
+}`
 Wird zurückgegeben, wenn der Bot mit dieser ID nicht existiert.
 ***
 ## PUT
