@@ -66,4 +66,6 @@ Eine Erläuterung der einzelnen Parameter:
     "extra": []
 }`
 
+***
+
 # /bot/:id
