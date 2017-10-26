@@ -29,6 +29,7 @@ Keine
 ### Parameter
 `{
   "name":"",
+  "description":"",
   "intents":[
       {
         "id":0,
@@ -38,11 +39,11 @@ Keine
         "questions":[]
       }
   ]
-}
 }`
 
 Eine Erläuterung der einzelnen Parameter:
 ##### name - Der Name des Bots
+##### description - Die Beschreibung des Bots
 ##### Intents - Ein Array an Knotenpunkten, die den Gesprächsverlauf definieren
 * id - Die (fortlaufende) id des Intents
 * name - Der name des Intents
@@ -57,7 +58,7 @@ Eine Erläuterung der einzelnen Parameter:
     "message": "The bot has been created successfully.",
     "extra": []
 }`
-### Error
+### Fehlschlag
 #### Response
 `{
     "status": 404,
@@ -65,6 +66,7 @@ Eine Erläuterung der einzelnen Parameter:
     "message": "A bot with that name already exists!",
     "extra": []
 }`
+Wird zurückgegeben, wenn ein Bot mit dem übergebenen Namen bereits existiert.
 
 ***
 
@@ -78,17 +80,62 @@ Im Folgenden werden die genauen Definitionen dieser 3 Methoden erläutert:
 ***
 ## GET
 ### Header
+Keine
 ### Parameter
+* :id - Die ID des Bots
 ### Erfolg
 #### Response
-``
+`{
+	"status": 200,
+	"error": false,
+	"message": "The bot has been Found!",
+	"extra": {
+		"name": "",
+                "description":"",
+                "id":"",
+		"intents": [{
+			"id": 0,
+			"name": "",
+			"answer": "",
+			"nextIntents": [],
+			"questions": []
+		}]
+	}
+}`
+
+In extra würde der eigentliche Bot stehen. Eine Erläuterung der einzelnen Parameter des Responses in extra, ist in POST /bot unter dem Punkt "Parameter" zu finden.
+### Fehlschlag
+#### Response
+`{
+    "status": 404,
+    "error": true,
+    "message": "The bot could not be found!",
+    "extra": []
+}`
+Wird zurückgegeben, wenn der Bot mit dieser ID nicht existiert.
 ***
 ## DELETE
 ### Header
+Keine
 ### Parameter
+* :id - Die ID des Bots
 ### Erfolg
 #### Response
-``
+`{
+    "status": 200,
+    "error": true,
+    "message": "The Bot has been deleted successfully!",
+    "extra": []
+}`
+### Fehlschlag
+#### Response
+`{
+    "status": 404,
+    "error": true,
+    "message": "The bot could not be found!",
+    "extra": []
+}`
+Wird zurückgegeben, wenn der Bot mit dieser ID nicht existiert.
 ***
 ## PUT
 ### Header
