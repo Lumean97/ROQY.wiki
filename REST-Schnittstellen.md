@@ -8,6 +8,7 @@ In diesem Endpunkt gibt es 2 Methoden die angesprochen werden können:
 Im Folgenden werden die genauen Definitionen dieser 2 Methoden erläutert:
 ***
 ## GET
+GET /bot
 ### Header
 Keine
 ### Parameter
@@ -26,6 +27,7 @@ Keine
 ***
 
 ## POST
+POST /bot
 ### Header
 Keine
 ### Parameter
@@ -87,6 +89,7 @@ In diesem Endpunkt gibt es 3 Methoden die angesprochen werden können:
 Im Folgenden werden die genauen Definitionen dieser 3 Methoden erläutert:
 ***
 ## GET
+GET /bot/:id
 ### Header
 Keine
 ### Parameter
@@ -127,6 +130,7 @@ In extra würde der eigentliche Bot stehen. Eine Erläuterung der einzelnen Para
 Wird zurückgegeben, wenn der Bot mit dieser ID nicht existiert.
 ***
 ## DELETE
+DELETE /bot/:id
 ### Header
 Keine
 ### Parameter
@@ -154,6 +158,7 @@ Keine
 Wird zurückgegeben, wenn der Bot mit dieser ID nicht existiert.
 ***
 ## PUT
+PUT /bot/:id
 ### Header
 Keine
 ### Parameter
@@ -190,6 +195,7 @@ Eine genaue Beschreibung der Parameter ist unter POST /bot Parameter zu finden.
 # /bot/:id/status
 In diesem Endpunkt ist es möglich, den genauen Status des Bots abzurufen. Im folgenden die genaue Erläuterung:
 ## GET
+GET /bot/:id/status
 ### Header
 Keine
 ### Parameter
@@ -211,6 +217,7 @@ Keine
 # /bot/:id/start
 In diesem Endpunkt ist es möglich, den Bot zu starten. Im folgenden die genaue Erläuterung:
 ## GET
+GET /bot/:id/start
 ### Header
 Keine
 ### Parameter
@@ -229,6 +236,7 @@ Keine
 # /bot/:id/stop
 In diesem Endpunkt ist es möglich, den Bot zu stoppen. Im folgenden die genaue Erläuterung:
 ## GET
+GET /bot/:id/stop
 ### Header
 Keine
 ### Parameter
