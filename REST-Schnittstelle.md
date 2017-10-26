@@ -65,3 +65,5 @@ Eine Erläuterung der einzelnen Parameter:
     "message": "A bot with that name already exists!",
     "extra": []
 }`
+
+#/bot/:id
