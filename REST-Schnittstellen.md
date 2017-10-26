@@ -42,7 +42,8 @@ Keine
         "questions":[]
       }
   ]
-}```
+}
+```
 
 Eine Erläuterung der einzelnen Parameter:
 ##### name - Der Name des Bots
@@ -61,7 +62,8 @@ Eine Erläuterung der einzelnen Parameter:
     "error": false,
     "message": "The bot has been created successfully.",
     "extra": []
-}```
+}
+```
 ### Fehlschlag
 #### Response
 ```json
@@ -70,7 +72,8 @@ Eine Erläuterung der einzelnen Parameter:
     "error": true,
     "message": "A bot with that name already exists!",
     "extra": []
-}```
+}
+```
 Wird zurückgegeben, wenn ein Bot mit dem übergebenen Namen bereits existiert.
 
 ***
@@ -107,7 +110,8 @@ Keine
 			"questions": []
 		}]
 	}
-}```
+}
+```
 
 In extra würde der eigentliche Bot stehen. Eine Erläuterung der einzelnen Parameter des Responses in extra, ist in POST /bot unter dem Punkt "Parameter" zu finden.
 ### Fehlschlag
@@ -118,7 +122,8 @@ In extra würde der eigentliche Bot stehen. Eine Erläuterung der einzelnen Para
     "error": true,
     "message": "The bot could not be found!",
     "extra": []
-}```
+}
+```
 Wird zurückgegeben, wenn der Bot mit dieser ID nicht existiert.
 ***
 ## DELETE
@@ -134,7 +139,8 @@ Keine
     "error": true,
     "message": "The Bot has been deleted successfully!",
     "extra": []
-}```
+}
+```
 ### Fehlschlag
 #### Response
 ```json
@@ -152,6 +158,7 @@ Wird zurückgegeben, wenn der Bot mit dieser ID nicht existiert.
 ### Erfolg
 #### Response
 ```json
+
 ```
 ***
 # Weitere Endpunkte
@@ -163,6 +170,7 @@ In diesem Endpunkt ist es möglich, den genauen Status des Bots abzurufen. Im fo
 ### Erfolg
 #### Response
 ```json
+
 ```
 ***
 # /bot/:id/start
@@ -173,6 +181,7 @@ In diesem Endpunkt ist es möglich, den Bot zu starten. Im folgenden die genaue 
 ### Erfolg
 #### Response
 ```json
+
 ```
 ***
 # /bot/:id/stop
@@ -183,4 +192,5 @@ In diesem Endpunkt ist es möglich, den Bot zu stoppen. Im folgenden die genaue 
 ### Erfolg
 #### Response
 ```json
+
 ```
