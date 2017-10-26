@@ -1,18 +1,19 @@
 In diesem Kapitel werden die einzelnen Rest Schnittstellen erläutert.
 
+# /bot
 In diesem Endpunkt gibt es 2 Methoden die angesprochen werden können:
 * GET
 * POST
 
 Im Folgenden werden die genauen Definitionen dieser 2 Methoden erläutert:
 ***
-# GET
-## Header
+## GET
+### Header
 Keine
-## Parameter
+### Parameter
 Keine
-## Erfolg
-### Response
+### Erfolg
+#### Response
 `{
     "status": 200,
     "error": false,
@@ -22,10 +23,10 @@ Keine
 
 ***
 
-# POST
-## Header
+## POST
+### Header
 Keine
-## Parameter
+### Parameter
 `{
   "name":"",
   "intents":[
@@ -41,23 +42,23 @@ Keine
 }`
 
 Eine Erläuterung der einzelnen Parameter:
-#### name - Der Name des Bots
-#### Intents - Ein Array an Knotenpunkten, die den Gesprächsverlauf definieren
+##### name - Der Name des Bots
+##### Intents - Ein Array an Knotenpunkten, die den Gesprächsverlauf definieren
 * id - Die (fortlaufende) id des Intents
 * name - Der name des Intents
 * answer - Eine Antwort für dieses Intent
 * nextIntent - Ein Array an ID's der Itents, die auf diesen folgen können ("Childs")
 * questions - Fragen, welche beispielsweise auf diesen Intent führen können (Strings)
-## Erfolg
-### Response
+### Erfolg
+#### Response
 `{
     "status": 201,
     "error": false,
     "message": "The bot has been created successfully.",
     "extra": []
 }`
-## Error
-### Response
+### Error
+#### Response
 `{
     "status": 404,
     "error": true,
