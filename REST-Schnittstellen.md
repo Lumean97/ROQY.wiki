@@ -19,7 +19,7 @@ Keine
     "status": 200,
     "error": false,
     "message": "All bots has been returned.",
-    "extra": []
+    "extra": {}
 }
 ```
 
@@ -61,7 +61,7 @@ Eine Erläuterung der einzelnen Parameter:
     "status": 201,
     "error": false,
     "message": "The bot has been created successfully.",
-    "extra": []
+    "extra": {}
 }
 ```
 ### Fehlschlag
@@ -71,7 +71,7 @@ Eine Erläuterung der einzelnen Parameter:
     "status": 404,
     "error": true,
     "message": "A bot with that name already exists!",
-    "extra": []
+    "extra": {}
 }
 ```
 Wird zurückgegeben, wenn ein Bot mit dem übergebenen Namen bereits existiert.
@@ -121,7 +121,7 @@ In extra würde der eigentliche Bot stehen. Eine Erläuterung der einzelnen Para
     "status": 404,
     "error": true,
     "message": "The bot could not be found!",
-    "extra": []
+    "extra": {}
 }
 ```
 Wird zurückgegeben, wenn der Bot mit dieser ID nicht existiert.
@@ -138,7 +138,7 @@ Keine
     "status": 200,
     "error": true,
     "message": "The Bot has been deleted successfully!",
-    "extra": []
+    "extra": {}
 }
 ```
 ### Fehlschlag
@@ -148,17 +148,42 @@ Keine
     "status": 404,
     "error": true,
     "message": "The bot could not be found!",
-    "extra": []
-}```
+    "extra": {}
+}
+```
 Wird zurückgegeben, wenn der Bot mit dieser ID nicht existiert.
 ***
 ## PUT
 ### Header
+Keine
 ### Parameter
+* :id - ID des Bots
+* JSON Body:
+```json
+{
+  "name":"",
+  "description":"",
+  "intents":[
+      {
+        "id":0,
+        "name":"",
+        "answer":"",
+        "nextIntents":[],
+        "questions":[]
+      }
+  ]
+}
+```
+Eine genaue Beschreibung der Parameter ist unter POST /bot Parameter zu finden.
 ### Erfolg
 #### Response
 ```json
-
+{
+    "status": 200,
+    "error": false,
+    "message": "The has been updated Successfully!",
+    "extra": {}
+}
 ```
 ***
 # Weitere Endpunkte
@@ -166,31 +191,55 @@ Wird zurückgegeben, wenn der Bot mit dieser ID nicht existiert.
 In diesem Endpunkt ist es möglich, den genauen Status des Bots abzurufen. Im folgenden die genaue Erläuterung:
 ## GET
 ### Header
+Keine
 ### Parameter
+* :id - Die ID des Bots
 ### Erfolg
 #### Response
 ```json
-
+{
+	"status": 200,
+	"error": false,
+	"message": "Bot status has been returned.",
+	"extra": {
+		"status": ""
+	}
+}
 ```
+"status" kann hierbei: "running", "stopped", "testmode" oder "error" sein.
 ***
 # /bot/:id/start
 In diesem Endpunkt ist es möglich, den Bot zu starten. Im folgenden die genaue Erläuterung:
 ## GET
 ### Header
+Keine
 ### Parameter
+* :id - Die ID des Bots
 ### Erfolg
 #### Response
 ```json
-
+{
+	"status": 200,
+	"error": false,
+	"message": "The bot has been successfully started!",
+	"extra": {}
+}
 ```
 ***
 # /bot/:id/stop
 In diesem Endpunkt ist es möglich, den Bot zu stoppen. Im folgenden die genaue Erläuterung:
 ## GET
 ### Header
+Keine
 ### Parameter
+* :id - Die ID des Bots
 ### Erfolg
 #### Response
 ```json
-
+{
+	"status": 200,
+	"error": false,
+	"message": "The bot has been successfully stopped!",
+	"extra": {}
+}
 ```
