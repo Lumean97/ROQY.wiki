@@ -74,7 +74,7 @@ In diesem Endpunkt gibt es 3 Methoden die angesprochen werden können:
 * DELETE
 * PUT
 
-Im Folgenden werden die genauen Definitionen dieser 2 Methoden erläutert:
+Im Folgenden werden die genauen Definitionen dieser 3 Methoden erläutert:
 ***
 ## GET
 ### Header
@@ -91,6 +91,34 @@ Im Folgenden werden die genauen Definitionen dieser 2 Methoden erläutert:
 ``
 ***
 ## PUT
+### Header
+### Parameter
+### Erfolg
+#### Response
+``
+***
+# Weitere Endpunkte
+# /bot/:id/status
+In diesem Endpunkt ist es möglich, den genauen Status des Bots abzurufen. Im folgenden die genaue Erläuterung:
+## GET
+### Header
+### Parameter
+### Erfolg
+#### Response
+``
+***
+# /bot/:id/start
+In diesem Endpunkt ist es möglich, den Bot zu starten. Im folgenden die genaue Erläuterung:
+## GET
+### Header
+### Parameter
+### Erfolg
+#### Response
+``
+***
+# /bot/:id/stop
+In diesem Endpunkt ist es möglich, den Bot zu stoppen. Im folgenden die genaue Erläuterung:
+## GET
 ### Header
 ### Parameter
 ### Erfolg
