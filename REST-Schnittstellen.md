@@ -10,7 +10,7 @@ Im Folgenden werden die genauen Definitionen dieser 2 Methoden erläutert:
 ## GET
 GET /bot
 ### Header
-Keine
+* Authentification - Account ID von LiveEngage
 ### Parameter
 Keine
 ### Erfolg
@@ -29,7 +29,7 @@ Keine
 ## POST
 POST /bot
 ### Header
-Keine
+* Authentification - Account ID von LiveEngage
 ### Parameter
 ```json
 {
@@ -91,7 +91,7 @@ Im Folgenden werden die genauen Definitionen dieser 3 Methoden erläutert:
 ## GET
 GET /bot/:id
 ### Header
-Keine
+* Authentification - Account ID von LiveEngage
 ### Parameter
 * :id - Die ID des Bots
 ### Erfolg
@@ -132,7 +132,7 @@ Wird zurückgegeben, wenn der Bot mit dieser ID nicht existiert.
 ## DELETE
 DELETE /bot/:id
 ### Header
-Keine
+* Authentification - Account ID von LiveEngage
 ### Parameter
 * :id - Die ID des Bots
 ### Erfolg
@@ -160,7 +160,7 @@ Wird zurückgegeben, wenn der Bot mit dieser ID nicht existiert.
 ## PUT
 PUT /bot/:id
 ### Header
-Keine
+* Authentification - Account ID von LiveEngage
 ### Parameter
 * :id - ID des Bots
 * JSON Body:
@@ -197,7 +197,7 @@ In diesem Endpunkt ist es möglich, den genauen Status des Bots abzurufen. Im fo
 ## GET
 GET /bot/:id/status
 ### Header
-Keine
+* Authentification - Account ID von LiveEngage
 ### Parameter
 * :id - Die ID des Bots
 ### Erfolg
@@ -219,7 +219,7 @@ In diesem Endpunkt ist es möglich, den Bot zu starten. Im folgenden die genaue 
 ## GET
 GET /bot/:id/start
 ### Header
-Keine
+* Authentification - Account ID von LiveEngage
 ### Parameter
 * :id - Die ID des Bots
 ### Erfolg
@@ -238,7 +238,7 @@ In diesem Endpunkt ist es möglich, den Bot zu stoppen. Im folgenden die genaue 
 ## GET
 GET /bot/:id/stop
 ### Header
-Keine
+* Authentification - Account ID von LiveEngage
 ### Parameter
 * :id - Die ID des Bots
 ### Erfolg
