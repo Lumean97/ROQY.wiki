@@ -216,8 +216,8 @@ GET /bot/:id/status
 ***
 # /bot/:id/start
 In diesem Endpunkt ist es möglich, den Bot zu starten. Im folgenden die genaue Erläuterung:
-## GET
-GET /bot/:id/start
+## PUT
+PUT /bot/:id/start
 ### Header
 * Authentification - Account ID von LiveEngage
 ### Parameter
@@ -235,8 +235,8 @@ GET /bot/:id/start
 ***
 # /bot/:id/stop
 In diesem Endpunkt ist es möglich, den Bot zu stoppen. Im folgenden die genaue Erläuterung:
-## GET
-GET /bot/:id/stop
+## PUT
+PUT /bot/:id/stop
 ### Header
 * Authentification - Account ID von LiveEngage
 ### Parameter
