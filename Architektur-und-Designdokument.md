@@ -33,10 +33,15 @@ Links zu den angegebenen Programmiersprachen finden Sie unter dem Punkt "Downloa
 
 # Sichten
 
-## Bausteinsicht
+* Im fortlaufenden Projektgeschehnis können Änderungen an den Sichten und Diagrammen durchgeführt werden.  
+Die folgenden Punkte sind also nicht als fix zu betrachten.
+
+## Bausteinsicht  
+
 ![](https://s1.postimg.org/532fgoxpj3/Baustein.png)
 
-## Verteilungssicht
+## Verteilungssicht  
+
 ![](https://s1.postimg.org/5e20o0eihb/Sicht.png)
 
 # Aufteilung der Implementierung
@@ -46,14 +51,14 @@ Links zu den angegebenen Programmiersprachen finden Sie unter dem Punkt "Downloa
 ### Komponentendiagramm
 ![](https://s1.postimg.org/2fpqkibtm7/Komponenten.png)
 
-### Aktivitätsdiagramm 
+### Flussdiagramm 
 ![](https://s1.postimg.org/1r98enmfy7/boterstellen.png)
 ![](https://s1.postimg.org/15zksd6s27/botl_schen.png)
 
 ## Backend
 
-![]()
 /*Diagramme hier einfügen*/
+![]()
 
 ## Stakeholder
 * Kunde LivePerson: LivePerson, Mannheim.  
@@ -66,5 +71,6 @@ Prof. Dr. Peter Kaiser, Prof. Dr. Sven Klaus
 * Techniker:LivePerson, Mannheim.  
 Mitarbeiter von LivePerson
 
-Kontaktdaten zu den angegeben Personen finden Sie in unserem Projekthandbuch. Link zum GoogleDoc.Dokument: https://docs.google.com/document/d/1Ul5NbZqNpzSh62oxx_xYYbuIcMbxYau4uEnrsrlK3O4/edit
+Kontaktdaten zu den angegeben Personen finden Sie in unserem Projekthandbuch.  
+Link zum GoogleDokument: https://docs.google.com/document/d/1Ul5NbZqNpzSh62oxx_xYYbuIcMbxYau4uEnrsrlK3O4/edit
 
