@@ -1,1 +1,1 @@
-#Header 1 Architektur und Designdokument
+#Architektur und Designdokument
