@@ -31,8 +31,16 @@ Links zu den angegebenen Programmiersprachen finden Sie unter dem Punkt "Downloa
 * Beantwortet häufige Fragen.
 * Frage und Antwortmöglichkeiten sind konfigurierbar.
 
+# Sichten
+
+## Bausteinsicht
+
+## Verteilungssicht
+
 # Aufteilung der Implementierung
 
 ## Frontend
 
-* Kopomonentendiagramm
+### Komponentendiagramm
+
+### Aktivitätsdiagramm
