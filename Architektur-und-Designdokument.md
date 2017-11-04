@@ -55,7 +55,8 @@ Dr. Stefan Seedorf, Christian-André Giehl, Simon Pelczer
 * Entwicklerteam: Ravenclaw, Hochschule Mannheim.  
 Manuel Schwalm, Moritz Mundhenke, Madrid Dajsinani, Sohebullah Abdi, Özkan Ünlü, David Casparby, Berna Koca, Eva-Marie Uhl, Daria Babco, Anna Deis
 * Management: Hochschule Mannheim, Fakultät Informatik.  
-Prof. Dr. Peter Kaiser, Prof. Dr. Sven Klaus
+Prof. Dr. Peter Kaiser, Prof. Dr. Sven Klaus  
+
 * Techniker:LivePerson, Mannheim.  
 Mitarbeiter von LivePerson
 
