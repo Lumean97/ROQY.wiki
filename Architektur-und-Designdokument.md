@@ -14,7 +14,6 @@ Das "fertige" Programm wird mit der API des Kunden verbunden.
 * Die Datenbank welche für den Dienst benötigt wird ist eine MongoDB. 
 
 Links zu den angegebenen Programmiersprachen finden Sie unter dem Punkt "Downloads"
-  
 
 ## Welche Art von Bots werden wir implementieren?
 
@@ -31,3 +30,9 @@ Links zu den angegebenen Programmiersprachen finden Sie unter dem Punkt "Downloa
 
 * Beantwortet häufige Fragen.
 * Frage und Antwortmöglichkeiten sind konfigurierbar.
+
+# Aufteilung der Implementierung
+
+## Frontend
+
+* Kopomonentendiagramm
