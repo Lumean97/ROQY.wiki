@@ -34,20 +34,25 @@ Links zu den angegebenen Programmiersprachen finden Sie unter dem Punkt "Downloa
 # Sichten
 
 ## Bausteinsicht
-![Text](https://picload.org/view/drdocdwi/baustein.png.html)
+![](https://picload.org/view/drdocdwi/baustein.png.html)
+![]()
 
 ## Verteilungssicht
+![]()
 
 # Aufteilung der Implementierung
 
 ## Frontend
 
 ### Komponentendiagramm
+![]()
 
 ### Aktivitätsdiagramm
+![]()
 
 ## Backend
 
+![]()
 /*Diagramme hier einfügen*/
 
 ## Stakeholder
