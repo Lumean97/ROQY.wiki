@@ -6,8 +6,6 @@ Die Bots werden im Bereich Messaging eingesetzt.
 Es ist zu beachten, dass die Konfigurationsoberfläche und die Runtimeumgebung strikt voneinander getrennt ist.
 Das "fertige" Programm wird mit der API des Kunden verbunden.
 
-
-
 ## Programmiersprachen
 
 * Frontend: Vue.js, VueMaterials (Styleguide), Axios (REST)
@@ -15,10 +13,8 @@ Das "fertige" Programm wird mit der API des Kunden verbunden.
 * Die Bot-Runtime ist auf einem Docker (CE) aufgesetzt, welches auf einem Linux Server betrieben wird.
 * Die Datenbank welche für den Dienst benötigt wird ist eine MongoDB. 
 
-
 Links zu den angegebenen Programmiersprachen finden Sie unter dem Punkt "Downloads"
-
-
+  
 
 ## Welche Art von Bots werden wir implementieren?
 
@@ -30,7 +26,6 @@ Links zu den angegebenen Programmiersprachen finden Sie unter dem Punkt "Downloa
 * Bietet eine Anzahl an Antwortmöglichkeiten, aus denen man auswählen kann.
 * Abhängig von der Antwort, wird an einen weiteren Bot oder einen menschlichen Agenten übergeben.
 * Die Antwortmöglichkeiten sind konfigurierbar.
-
 
 ### FAQ-Bot
 
