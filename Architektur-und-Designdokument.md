@@ -9,7 +9,10 @@ Das "fertige" Programm wird mit der API des Kunden verbunden.
 ## Programmiersprachen
 
 * Frontend: Vue.js, VueMaterials (Styleguide), Axios (REST)
-* Backend: Node.js, MongoDB, ...
+* Backend: Node.js, MongoDB,...
+* Die Bot-Runtime ist auf einem Docker (CE) aufgesetzt, welches auf einem Linux Server betrieben wird.
+* Die Datenbank welche für den Dienst benötigt wird ist eine MongoDB. 
+
 
 Links zu den angegebenen Programmiersprachen finden Sie unter dem Punkt "Downloads"
 
@@ -17,4 +20,9 @@ Links zu den angegebenen Programmiersprachen finden Sie unter dem Punkt "Downloa
 
 * Welcome-Bot
 * FAQ-Bot
+
+### Welcome-Bot
+
+
+
 
