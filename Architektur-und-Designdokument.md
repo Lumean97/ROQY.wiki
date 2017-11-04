@@ -34,21 +34,21 @@ Links zu den angegebenen Programmiersprachen finden Sie unter dem Punkt "Downloa
 # Sichten
 
 ## Bausteinsicht
-![](https://picload.org/view/drdocdwi/baustein.png.html)
-![]()
+![](https://s1.postimg.org/532fgoxpj3/Baustein.png)
 
 ## Verteilungssicht
-![]()
+![](https://s1.postimg.org/5e20o0eihb/Sicht.png)
 
 # Aufteilung der Implementierung
 
 ## Frontend
 
 ### Komponentendiagramm
-![]()
+![](https://s1.postimg.org/2fpqkibtm7/Komponenten.png)
 
-### Aktivitätsdiagramm
-![]()
+### Aktivitätsdiagramm 
+![](https://s1.postimg.org/1r98enmfy7/boterstellen.png)
+![](https://s1.postimg.org/15zksd6s27/botl_schen.png)
 
 ## Backend
 
