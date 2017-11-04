@@ -50,12 +50,12 @@ Links zu den angegebenen Programmiersprachen finden Sie unter dem Punkt "Downloa
 /*Diagramme hier einfügen*/
 
 ## Stakeholder
-* Kunde LivePerson: LivePerson, Mannheim.   
+* Kunde LivePerson: LivePerson, Mannheim.  
 Dr. Stefan Seedorf, Christian-André Giehl, Simon Pelczer
-* Entwicklerteam: Ravenclaw, Hochschule Mannheim.
+* Entwicklerteam: Ravenclaw, Hochschule Mannheim.  
 Manuel Schwalm, Moritz Mundhenke, Madrid Dajsinani, Sohebullah Abdi, Özkan Ünlü, David Casparby, Berna Koca, Eva-Marie Uhl, Daria Babco, Anna Deis
-* Management: Hochschule Mannheim, Fakultät Informatik.
+* Management: Hochschule Mannheim, Fakultät Informatik.  
 Prof. Dr. Peter Kaiser, Prof. Dr. Sven Klaus
-* Techniker:LivePerson, Mannheim.
+* Techniker:LivePerson, Mannheim.  
 Mitarbeiter von LivePerson
 
