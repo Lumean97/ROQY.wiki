@@ -58,14 +58,16 @@ _Wie diese Option umgesetzt wird ist momentan unklar!_
 * route/ : Hauptseite auf der die Bots aufgelistet sind
 * route/newBot: Seite auf der die Bots erstellt werden
 * route/botConfig: Seite auf der die Bots eingestellt werden
-* Input: Input Feld welches Text annimmt
+* Input: Feld welches Text annimmt
 * Buttonpress: Wird durch anklicken aktiviert
-* add.StoreNewBot: Unterpunkt welcher automatisch ausgeführt wird
+* store.addNewBot: Unterpunkt welcher automatisch ausgeführt wird
 
 #### Bot löschen
 ![](https://s1.postimg.org/9fn35lc6kv/new2.png)
 
-* 
+Start : route/, Bot-Overview  
+* confirmation window: Abfrage ob Bot wirklich gelöscht werden soll
+* store.deleteBot : Unterpunkt welcher automatisch ausgeführt wird
 
 ## Backend
 
