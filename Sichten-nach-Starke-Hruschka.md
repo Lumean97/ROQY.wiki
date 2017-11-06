@@ -1,4 +1,4 @@
-Im fortlaufenden Projektgeschehnis können Änderungen an den Sichten und Diagrammen durchgeführt werden. Die folgenden Punkte sind also nicht als fix zu betrachten!
+Im fortlaufenden Projekt können Änderungen an den Sichten und Diagrammen durchgeführt werden. Die folgenden Punkte sind also nicht als fix zu betrachten!
 
 ## Bausteinsicht  
 
@@ -43,13 +43,29 @@ Unsere Komponente laufen auf einem Docker CE
 ### Komponentendiagramm
 ![](https://s1.postimg.org/2fpqkibtm7/Komponenten.png)
 
+#### Ablauf beim erstellen von einem Bot
+* Bot-Overview und Bot-Config bilden das Bindeglied für das erstellen eines Bots
+* Es ist vorgesehen eine Simple und Extended Version in der Bot-Config hinzuzufügen.  
+_Wie diese Option umgesetzt wird ist momentan unklar!_
+* Datenabruf-/änderung erfolgt über den Store
+* Store kommuniziert mit dem Backend über REST-Schnittstellen
+
 ### Flussdiagramm 
 
 #### Bot erstellen 
-![](https://s1.postimg.org/1r98enmfy7/boterstellen.png)
+![](https://s1.postimg.org/3x4ypfto3z/new1.png)
+
+* route/ : Hauptseite auf der die Bots aufgelistet sind
+* route/newBot: Seite auf der die Bots erstellt werden
+* route/botConfig: Seite auf der die Bots eingestellt werden
+* Input: Input Feld welches Text annimmt
+* Buttonpress: Wird durch anklicken aktiviert
+* add.StoreNewBot: Unterpunkt welcher automatisch ausgeführt wird
 
 #### Bot löschen
-![](https://s1.postimg.org/15zksd6s27/botl_schen.png)
+![](https://s1.postimg.org/9fn35lc6kv/new2.png)
+
+* 
 
 ## Backend
 
