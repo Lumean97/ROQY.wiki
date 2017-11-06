@@ -1,5 +1,4 @@
-* Im fortlaufenden Projektgeschehnis können Änderungen an den Sichten und Diagrammen durchgeführt werden.  
-Die folgenden Punkte sind also nicht als fix zu betrachten!
+* Im fortlaufenden Projektgeschehnis können Änderungen an den Sichten und Diagrammen durchgeführt werden. Die folgenden Punkte sind also nicht als fix zu betrachten!
 
 ## Bausteinsicht  
 
