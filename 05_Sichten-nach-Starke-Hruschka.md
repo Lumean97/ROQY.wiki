@@ -72,6 +72,39 @@ Start : route/, Bot-Overview
 ## Backend
 
 ![](https://s1.postimg.org/7xncb9m1gv/Whats_App_Image_2017-10-24_at_12.31.24.jpg)
+Eine grobe erste Version eines Klassendiagramms für das Backend. Der configuratorService stellt hierbei den Punkt für die REST Schnittstellen dar. Die Botconfig und die Runtime kommunizieren nicht direkt; Nur über den DBConnector. Gibt es Änderungen, so soll diese in den DBConnector geschrieben werden. Durch regelmäßiges auslesen von der Datenbank soll festgestellt werden, was geändert wurde. Dies wird mit Observern für jeden Bot gelöst.
+
+Jeder Bot hat hierbei seinen eigenen Observer, welcher den Eintrag in der Datenbank überwacht.
 ![](https://s1.postimg.org/9lwp8glbpr/Whats_App_Image_2017-11-03_at_11.39.15.jpg)
+In dieser Funktion kann etwas gelöscht werden. Hierfür muss folgendes JSON übergeben werden:
+
+```
+{
+"botId":"",
+"intentId":""
+}
+```
+* botId - die ID des Bots auf welchem zugegriffen werden soll.
+* intentId (optional) - die ID des Intents welcher gelöscht werden soll. Wird diese nicht übergeben, so soll der Bot welcher in der botId angegeben ist gelöscht werden.
 ![](https://s1.postimg.org/28erdv0bdb/Whats_App_Image_2017-11-03_at_11.39.16_1.jpg)
+In dieser Funktion können neue Daten in die DB geschrieben werden. Hierfür muss folgendes JSON übergeben werden:
+```
+{
+"botId":"",
+"intentId":"",
+"data":{} 
+}
+```
+* botId - die ID des Bots auf welchem zugegriffen werden soll.
+* intentId (optional) - die ID des Intents auf welchem zugegriffen werden soll. Wird diese nicht übergeben, so soll der Bot welcher in der botId angegeben ist überschrieben werden mit "data".
+* data - Daten welche eingefügt werden sollen. Diese können entweder der eigentliche Bot sein, oder ein Intent. Will man beispielsweise den Namen eines Intents ändern, so muss der selbe Intent, mit neuem Namen in data übergeben werden.
 ![](https://s1.postimg.org/2bydbl4r1b/Whats_App_Image_2017-11-03_at_11.39.16.jpg)
+In dieser Funktion können  Daten aus der DB gelesen werden. Hierfür muss folgendes JSON übergeben werden:
+```
+{
+"botId":"",
+"intentId":""
+}
+```
+* botId (optional) - die ID des Bots welcher zurückgegeben werden soll, oder auf den zugegriffen werden soll. Wird dieser Wert nicht übergeben, so sollen alle Bots zurückgegeben werden.
+* intentId (optional) - die ID des Intents welcher zurückgegeben werden soll. Wird dieser Wert nicht übergeben, so soll der Bot welcher in botId definiert wurde übergeben werden (sofern dieser übergeben wurde, ansonsten sollen alle Bots zurückgegeben werden.)
