@@ -78,7 +78,7 @@ Jeder Bot hat hierbei seinen eigenen Observer, welcher den Eintrag in der Datenb
 ![](https://s1.postimg.org/9lwp8glbpr/Whats_App_Image_2017-11-03_at_11.39.15.jpg)
 In dieser Funktion kann etwas gelöscht werden. Hierfür muss folgendes JSON übergeben werden:
 
-```
+```json
 {
 "botId":"",
 "intentId":""
@@ -88,7 +88,7 @@ In dieser Funktion kann etwas gelöscht werden. Hierfür muss folgendes JSON üb
 * intentId (optional) - die ID des Intents welcher gelöscht werden soll. Wird diese nicht übergeben, so soll der Bot welcher in der botId angegeben ist gelöscht werden.
 ![](https://s1.postimg.org/28erdv0bdb/Whats_App_Image_2017-11-03_at_11.39.16_1.jpg)
 In dieser Funktion können neue Daten in die DB geschrieben werden. Hierfür muss folgendes JSON übergeben werden:
-```
+```json
 {
 "botId":"",
 "intentId":"",
@@ -100,7 +100,7 @@ In dieser Funktion können neue Daten in die DB geschrieben werden. Hierfür mus
 * data - Daten welche eingefügt werden sollen. Diese können entweder der eigentliche Bot sein, oder ein Intent. Will man beispielsweise den Namen eines Intents ändern, so muss der selbe Intent, mit neuem Namen in data übergeben werden.
 ![](https://s1.postimg.org/2bydbl4r1b/Whats_App_Image_2017-11-03_at_11.39.16.jpg)
 In dieser Funktion können  Daten aus der DB gelesen werden. Hierfür muss folgendes JSON übergeben werden:
-```
+```json
 {
 "botId":"",
 "intentId":""
