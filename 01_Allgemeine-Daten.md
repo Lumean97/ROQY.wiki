@@ -17,4 +17,7 @@ Email : Özkan Ünlü, ricordea1718@gmail.com_
 _Ein Fakultätsaccount wird benötigt!_
 
 ## Link zum Discord
-* https://discord.gg/E6RzCFf
+[Join Discord](https://discord.gg/E6RzCFf)
+
+## Link zum Slack joinen
+[Join Slack](https://join.slack.com/t/sep-hogwarts/shared_invite/enQtMjU2Mjg2OTY3Mzk4LTdhMTViMzlmZjY5ZWE1Y2Y4NmQxMmMyOGNmZTNkOGNjZTY5MjA4NDFmMGUwZjk2ZjlkMzkzM2VhODcxYjJmYzM)
