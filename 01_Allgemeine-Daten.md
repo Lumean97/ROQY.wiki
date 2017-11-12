@@ -1,3 +1,9 @@
+## Änderugnen welche von Architektur und Design in Diagrammen noch nicht erfasst wurden
+Solltet ihr Änderungen im Code vornehmen, welche von Architektur und Design in den Diagrammen noch nicht berücksichtigt wurden, so stellt bitte ein Issue mit dem Label "Anpassung A/D" und einem Querverweis:
+* Zum einen auf die Betreffende Datei
+* Das betreffende Diagramm
+* Den betreffenden commit mit den Änderungen (gegebenenfalls kommentieren)
+
 ## PC-Accountdaten
 * Name: thor
 * Passwort: VIR2013ws
