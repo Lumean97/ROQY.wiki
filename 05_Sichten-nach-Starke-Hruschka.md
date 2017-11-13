@@ -78,6 +78,7 @@ Jeder Bot hat hierbei seinen eigenen Observer, welcher den Eintrag in der Datenb
 ![](https://s1.postimg.org/154zmd2we7/Bildschirmfoto_2017-11-07_um_10.33.33.png)
 
 #### deleteFromDB ( request ) 
+Betrifft: [botconfig-backend/modules/dbconnector.js](https://github.com/Lumean97/SEP-Ravenclaw/blob/master/botconfig-backend/modules/dbconnector.js)
 In dieser Funktion kann etwas gelöscht werden. Hierfür muss folgendes JSON übergeben werden:
 
 ```json
@@ -91,6 +92,7 @@ In dieser Funktion kann etwas gelöscht werden. Hierfür muss folgendes JSON üb
 ![](https://s1.postimg.org/52klouymen/Bildschirmfoto_2017-11-07_um_10.33.16.png)
 
 #### writeFromDB ( request ) 
+Betrifft: [botconfig-backend/modules/dbconnector.js](https://github.com/Lumean97/SEP-Ravenclaw/blob/master/botconfig-backend/modules/dbconnector.js)
 In dieser Funktion können neue Daten in die DB geschrieben werden. Hierfür muss folgendes JSON übergeben werden:
 ```json
 {
@@ -105,6 +107,7 @@ In dieser Funktion können neue Daten in die DB geschrieben werden. Hierfür mus
 ![](https://s1.postimg.org/71gsf7i9zj/Bildschirmfoto_2017-11-07_um_10.33.25.png)
 
 #### readFromDB ( request )
+Betrifft: [botconfig-backend/modules/dbconnector.js](https://github.com/Lumean97/SEP-Ravenclaw/blob/master/botconfig-backend/modules/dbconnector.js)
 In dieser Funktion können  Daten aus der DB gelesen werden. Hierfür muss folgendes JSON übergeben werden:
 ```json
 {
@@ -121,6 +124,7 @@ Hier ist der Observer Lifecycle dargestellt; Das Diagramm sollte soweit selbst e
 
 ![](http://www.sep-ravenclaw.de/pics-for-wiki/Compare_oldData_with_newData.png)
 ##### Compare oldData with newData
+Betrifft: [botconfig-backend/modules/observer.js (Zu erstellen im Branch)](https://github.com/Lumean97/SEP-Ravenclaw/tree/master/botconfig-backend/modules)
 Idee ist 2 Listen anzulegen. Zum einen eine Liste mit den "alten" Bots, und eine mit den "neuen" Bots. Hier wird dann zuerst verglichen, ob die Bots in newData auch in oldData vorhanden sind. Wenn ja, werden diese aus beiden Listen entfernt!
 Sollte ein Eintrag in newData gefunden werden, der aber nicht in oldData gefunden werden kann, so muss dieser Eintrag der Runtime durch addBot(nextBot) hinzugefügt werden.
 Sobald newData leer ist, muss noch geschaut werden, ob oldData leer ist.
