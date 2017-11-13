@@ -19,7 +19,8 @@ Im fortlaufenden Projekt können Änderungen an den Sichten und Diagrammen durch
 * Datenaustausch erfolg über die Datenbank
 
 **Frontend**:  
-* MVVM-Prinzip:  
+* [Komponentendiagramm](https://github.com/Lumean97/SEP-Ravenclaw/wiki/05_Sichten-nach-Starke-Hruschka/_edit#frontend)
+* MVVM-Prinzip (Siehe auch [What is vue.js](https://vuejs.org/v2/guide/)):  
 ![](https://s1.postimg.org/6w5d23hjun/mvvm.png)
 
 ## Verteilungssicht  
@@ -40,12 +41,16 @@ Unsere Komponente laufen auf einem Docker CE
 
 ## Frontend
 
-Das Frontend wird in [Vue Js](https://vuejs.org/v2/guide/) entwickelt und nutzt NodeJS mit [webpack](https://webpack.github.io/) für den Build Prozess.
+Das Frontend wird in [Vue Js](https://vuejs.org/v2/guide/) entwickelt und nutzt NodeJS mit [webpack](https://webpack.github.io/) für den Build Prozess. Für das State Management wird [Vuex](https://vuex.vuejs.org/en/intro.html) verwendet, im folgenden als Store bezeichnet.
 
 ### Komponentendiagramm
 ![](https://s1.postimg.org/2fpqkibtm7/Komponenten.png)
 
-#### Ablauf beim erstellen von einem Bot
+#### Dateien
+* Store : [Index.js](https://github.com/Lumean97/SEP-Ravenclaw/blob/master/botconfig-frontend/src/store/index.js)
+* Komponenten : [Github](https://github.com/Lumean97/SEP-Ravenclaw/tree/master/botconfig-frontend/src/components)
+
+#### Ablauf beim Erstellen von einem Bot
 * Bot-Overview und Bot-Config bilden das Bindeglied für das erstellen eines Bots
 * Es ist vorgesehen eine Simple und Extended Version in der Bot-Config hinzuzufügen.  
 _Wie diese Option umgesetzt wird ist momentan unklar!_
@@ -55,21 +60,10 @@ _Wie diese Option umgesetzt wird ist momentan unklar!_
 ### Flussdiagramm 
 
 #### Bot erstellen 
-![](https://s1.postimg.org/3x4ypfto3z/new1.png)
+Bot erstellen kann als Use-Case im [Pflichtenheft](https://docs.google.com/document/d/1Nk85c7u1VBLfIS13B5kJk4_VFZUyTqShVaU_qVJKoyc/edit#heading=h.7d33hcmxdjcs) in Kapitel 4.2.1 gefunden werden
+![Bot erstellen](https://i.imgur.com/k3sjezl.png)
 
-* route/ : Hauptseite auf der die Bots aufgelistet sind
-* route/newBot: Seite auf der die Bots erstellt werden
-* route/botConfig: Seite auf der die Bots eingestellt werden
-* Input: Feld welches Text annimmt
-* Buttonpress: Wird durch anklicken aktiviert
-* store.addNewBot: Unterpunkt welcher automatisch ausgeführt wird
-
-#### Bot löschen
-![](https://s1.postimg.org/9fn35lc6kv/new2.png)
-
-Start : route/, Bot-Overview  
-* confirmation window: Abfrage ob Bot wirklich gelöscht werden soll
-* store.deleteBot : Unterpunkt welcher automatisch ausgeführt wird
+Dateien : [BotOverview.vue](https://github.com/Lumean97/SEP-Ravenclaw/blob/master/botconfig-frontend/src/components/BotOverview.vue) [BotCreator.vue](https://github.com/Lumean97/SEP-Ravenclaw/blob/master/botconfig-frontend/src/components/BotCreator.vue)
 
 ## Backend
 
