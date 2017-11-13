@@ -40,6 +40,8 @@ Unsere Komponente laufen auf einem Docker CE
 
 ## Frontend
 
+Das Frontend wird in [Vue Js](https://vuejs.org/v2/guide/) entwickelt und nutzt NodeJS mit [webpack](https://webpack.github.io/) für den Build Prozess.
+
 ### Komponentendiagramm
 ![](https://s1.postimg.org/2fpqkibtm7/Komponenten.png)
 
