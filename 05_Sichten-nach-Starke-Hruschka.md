@@ -114,3 +114,16 @@ In dieser Funktion können  Daten aus der DB gelesen werden. Hierfür muss folge
 ```
 * botId (optional) - die ID des Bots welcher zurückgegeben werden soll, oder auf den zugegriffen werden soll. Wird dieser Wert nicht übergeben, so sollen alle Bots zurückgegeben werden.
 * intentId (optional) - die ID des Intents welcher zurückgegeben werden soll. Wird dieser Wert nicht übergeben, so soll der Bot welcher in botId definiert wurde übergeben werden (sofern dieser übergeben wurde, ansonsten sollen alle Bots zurückgegeben werden.)
+
+![](http://www.sep-ravenclaw.de/pics-for-wiki/Observer_Lifecycle.png)
+#### Observer Lifecycle
+Hier ist der Observer Lifecycle dargestellt; Das Diagramm sollte soweit selbst erklärend sein, lediglich "Compare oldData with newData" wird im folgenden Flowchart erklärt:
+
+![](http://www.sep-ravenclaw.de/pics-for-wiki/Compare_oldData_with_newData.png)
+##### Compare oldData with newData
+Idee ist 2 Listen anzulegen. Zum einen eine Liste mit den "alten" Bots, und eine mit den "neuen" Bots. Hier wird dann zuerst verglichen, ob die Bots in newData auch in oldData vorhanden sind. Wenn ja, werden diese aus beiden Listen entfernt!
+Sollte ein Eintrag in newData gefunden werden, der aber nicht in oldData gefunden werden kann, so muss dieser Eintrag der Runtime durch addBot(nextBot) hinzugefügt werden.
+Sobald newData leer ist, muss noch geschaut werden, ob oldData leer ist.
+Falls nein, so muss jeder Bot der nun noch in oldData ist aus der Runtime mit deleteBot(nextBot) entfernt werden.
+
+Zuletzt wird noch oldData mit den von der Datenbank gefetchten Daten ersetzt, damit diese im nächsten Zyklus verglichen werden können.
