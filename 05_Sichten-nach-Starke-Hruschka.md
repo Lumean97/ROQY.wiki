@@ -21,7 +21,7 @@ Im fortlaufenden Projekt können Änderungen an den Sichten und Diagrammen durch
 **Frontend**:  
 * [Komponentendiagramm](https://github.com/Lumean97/SEP-Ravenclaw/wiki/05_Sichten-nach-Starke-Hruschka/_edit#frontend)
 * MVVM-Prinzip (Siehe auch [What is vue.js](https://vuejs.org/v2/guide/)):  
-![](https://s1.postimg.org/6w5d23hjun/mvvm.png)
+
 
 ## Verteilungssicht  
 
