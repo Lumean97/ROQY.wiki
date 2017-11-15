@@ -87,7 +87,7 @@ In dieser Funktion kann etwas gelöscht werden. Hierfür muss folgendes JSON üb
 * intentId (optional) - die ID des Intents welcher gelöscht werden soll. Wird diese nicht übergeben, so soll der Bot welcher in der botId angegeben ist gelöscht werden.
 ![](https://s1.postimg.org/52klouymen/Bildschirmfoto_2017-11-07_um_10.33.16.png)
 
-#### writeFromDB ( request ) 
+#### writeToDB ( request ) 
 Betrifft: [botconfig-backend/modules/dbconnector.js](https://github.com/Lumean97/SEP-Ravenclaw/blob/master/botconfig-backend/modules/dbconnector.js)
 In dieser Funktion können neue Daten in die DB geschrieben werden. Hierfür muss folgendes JSON übergeben werden:
 ```json
