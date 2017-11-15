@@ -3,7 +3,7 @@ In diesem Kapitel werden die einzelnen Rest Schnittstellen erläutert.
 In diesem Endpunkt gibt es 1 Methode die angesprochen werden kann:
 * GET
 
-Im Folgenden werden die genauen Definitionen dieser 2 Methoden erläutert:
+Im Folgenden wird die genaue Definition dieser Methode erläutert:
 ***
 ## GET
 GET /bot
@@ -30,7 +30,7 @@ Authorization - Authorization token zu übergeben in allen anderen Endpunkten! (
 #### Response
 ```json
 {
-	"status": 200,
+	"status": 401,
 	"error": false,
 	"message": "Sorry, you are not authorized for this action!",
 	"extra": {}
@@ -72,6 +72,8 @@ POST /bot
 {
   "name":"",
   "description":"",
+  "privacy": "",
+  "botType": "",
   "intents":[
       {
         "id":0,
@@ -87,6 +89,8 @@ POST /bot
 Eine Erläuterung der einzelnen Parameter:
 ##### name - Der Name des Bots
 ##### description - Die Beschreibung des Bots
+##### privacy - public oder private, je nach dem ob der Bot öffentlich im Marktplatz sein soll
+##### botType - faq oder welcome, je nach Bot art
 ##### Intents - Ein Array an Knotenpunkten, die den Gesprächsverlauf definieren
 * id - Die (fortlaufende) id des Intents
 * name - Der name des Intents
@@ -116,6 +120,43 @@ Eine Erläuterung der einzelnen Parameter:
 Wird zurückgegeben, wenn ein Bot mit dem übergebenen Namen bereits existiert.
 
 ***
+# /bot/public
+In diesem Endpunkt gibt es 1 Methode die angesprochen werden kann:
+* GET
+
+Im Folgenden wird die genaue Definition dieser Methode erläutert:
+***
+## GET
+GET /bot/public
+### Header
+Keiner
+### Parameter
+Keine
+### Erfolg
+#### Response
+```json
+{
+	"status": 200,
+	"error": false,
+	"message": "The bot has been Found!",
+	"extra": {
+		"name": "",
+		"description": "",
+		"id": "",
+		"privacy": "",
+		"botType": "",
+		"intents": [{
+			"id": 0,
+			"name": "",
+			"answer": "",
+			"nextIntents": [],
+			"questions": []
+		}]
+	}
+}
+```
+In extra würde der eigentliche Bot stehen. Eine Erläuterung der einzelnen Parameter des Responses in extra, ist in POST /bot unter dem Punkt "Parameter" zu finden.
+***
 
 # /bot/:id
 In diesem Endpunkt gibt es 3 Methoden die angesprochen werden können:
@@ -140,8 +181,10 @@ GET /bot/:id
 	"message": "The bot has been Found!",
 	"extra": {
 		"name": "",
-                "description":"",
-                "id":"",
+		"description": "",
+		"id": "",
+		"privacy": "",
+		"botType": "",
 		"intents": [{
 			"id": 0,
 			"name": "",
@@ -203,17 +246,17 @@ PUT /bot/:id
 * JSON Body:
 ```json
 {
-  "name":"",
-  "description":"",
-  "intents":[
-      {
-        "id":0,
-        "name":"",
-        "answer":"",
-        "nextIntents":[],
-        "questions":[]
-      }
-  ]
+	"status": 200,
+	"error": false,
+	"message": "The bot has been Found!",
+	"extra": {
+		"name": "",
+		"description": "",
+		"id": "",
+		"privacy": "",
+		"botType": "",
+		"intents": []
+	}
 }
 ```
 Eine genaue Beschreibung der Parameter ist unter POST /bot Parameter zu finden.
@@ -285,6 +328,42 @@ PUT /bot/:id/stop
 	"status": 200,
 	"error": false,
 	"message": "The bot has been successfully stopped!",
+	"extra": {}
+}
+```
+***
+# /bot/:id/stop
+In diesem Endpunkt ist es möglich, die privacy des Bots einzustellen. Im folgenden die genaue Erläuterung:
+## PUT
+PUT /bot/:id/privacy
+### Header
+* Authentification - Account ID von LiveEngage
+### Parameter
+* :id - Die ID des Bots
+* JSON Body
+```json
+{
+	"privacy":""
+}
+```
+privacy - die neue Privacy für den Bot. Zulässig sind: private und public
+### Erfolg
+#### Response
+```json
+{
+	"status": 200,
+	"error": false,
+	"message": "The bot has been successfully stopped!",
+	"extra": {}
+}
+```
+### Fehlschlag
+#### Response
+```json
+{
+	"status": 406,
+	"error": true,
+	"message": "Privacy type is not acceptable!",
 	"extra": {}
 }
 ```
