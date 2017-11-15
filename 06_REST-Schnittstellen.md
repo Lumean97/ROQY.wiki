@@ -1,4 +1,42 @@
 In diesem Kapitel werden die einzelnen Rest Schnittstellen erläutert.
+# /auth
+In diesem Endpunkt gibt es 1 Methode die angesprochen werden kann:
+* GET
+
+Im Folgenden werden die genauen Definitionen dieser 2 Methoden erläutert:
+***
+## GET
+GET /bot
+### Header
+Keiner
+### Parameter
+username - Nutzer name
+password - Passwort
+### Erfolg
+#### Response
+```json
+{
+	"status": 200,
+	"error": false,
+	"message": "Authorization was successfull!",
+	"extra": {
+		"Authorization": 0
+	}
+}
+```
+Authorization - Authorization token zu übergeben in allen anderen Endpunkten! (LiveEngage AccountID)
+
+### Fehlschlag
+#### Response
+```json
+{
+	"status": 200,
+	"error": false,
+	"message": "Sorry, you are not authorized for this action!",
+	"extra": {}
+}
+```
+***
 
 # /bot
 In diesem Endpunkt gibt es 2 Methoden die angesprochen werden können:
@@ -23,7 +61,6 @@ Keine
     "extra": {}
 }
 ```
-
 ***
 
 ## POST
