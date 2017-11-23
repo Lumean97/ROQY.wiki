@@ -46,6 +46,9 @@ Das Frontend wird in [Vue Js](https://vuejs.org/v2/guide/) entwickelt und nutzt 
 ### Komponentendiagramm
 ![](https://s1.postimg.org/2fpqkibtm7/Komponenten.png)
 
+### Bot Config Komponenten
+[Komponentensicht](https://i.imgur.com/B3iUOY9.png)
+
 #### Dateien
 * Store : [Index.js](https://github.com/Lumean97/SEP-Ravenclaw/blob/master/botconfig-frontend/src/store/index.js)
 * Komponenten : [Github](https://github.com/Lumean97/SEP-Ravenclaw/tree/master/botconfig-frontend/src/components)
