@@ -44,7 +44,7 @@ Unsere Komponente laufen auf einem Docker CE
 Das Frontend wird in [Vue Js](https://vuejs.org/v2/guide/) entwickelt und nutzt NodeJS mit [webpack](https://webpack.github.io/) für den Build Prozess. Für das State Management wird [Vuex](https://vuex.vuejs.org/en/intro.html) verwendet, im folgenden als Store bezeichnet.
 
 ### Komponentendiagramm
-![](https://s1.postimg.org/2fpqkibtm7/Komponenten.png)
+![](https://s2.postimg.org/tdegntj61/kompo.png)
 
 ### Bot Config Komponenten
 ![Komponentensicht](https://i.imgur.com/B3iUOY9.png)
