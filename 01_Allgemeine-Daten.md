@@ -22,7 +22,7 @@ Email : Özkan Ünlü, ricordea1718@gmail.com_
 
 _Ein Fakultätsaccount wird benötigt!_
 
-## Link zum Discord
+## Link zum SEP Discord
 [Join Discord](https://discord.gg/E6RzCFf)
 
 ## Link zum Slack joinen
